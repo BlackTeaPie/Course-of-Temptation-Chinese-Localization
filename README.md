@@ -8,6 +8,8 @@ Course of Temptation游戏授权中文本地化
 
 中文社区模组收录：[仓库](https://github.com/BlackTeaPie/CoT-Chinese-Mods)
 
+友情链接：其他项目
+- 魔王的恋人 [仓库](https://github.com/BlackTeaPie/The-Demon-Lords-Lover-Chinese-Localiztion) 像素风回合制RPG地下城游戏
 ---
 ## 目录
 
